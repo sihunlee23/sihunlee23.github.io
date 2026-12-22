@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이시훈 포트폴리오</title>
+<meta name="claude:search" content="AI·앱 개발자의 이력서 겸 포트폴리오 한 페이지 사이트입니다. 골프 스코어 앱, 웨이블릿 확산 모델 연구, 3D 웹 게임 등 다섯 프로젝트와 학력·경력을 봅니다. 워치 버튼을 눌러 보고, 이미지 복원 단계를 밀어 비교하고, 거리의 연도를 바꿔 볼 수 있습니다. 초록 페어웨이 그림이 첫 화면입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1a13);--ink:light-dark(#13261a,#f4f7f5);--sub:light-dark(#4c5d52,#a9b9ae);--line:light-dark(#d5ded7,#2a3f31);--soft:light-dark(#edf4ee,#16271d);--green:light-dark(#157a3e,#4fd487);--flag:light-dark(#c2410c,#ff8a4c);--deep:#0d4a28}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px,calc((100vw - 1160px)/2))}
+.soft{background:var(--soft)}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1{font-size:clamp(46px,8vw,84px);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(32px,4.6vw,48px);line-height:1.12;font-weight:800;letter-spacing:-.025em}
+h3{font-size:20px;line-height:1.35;font-weight:700}
+.lead{font-size:clamp(18px,2vw,21px);line-height:1.55;margin-top:14px;max-width:34em}
+.meta{color:var(--sub);margin-top:10px;font-size:15px}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--flag);outline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+button{font:inherit;cursor:pointer}
+figcaption,.cap{font-size:14px;line-height:1.5;color:var(--sub);margin-top:12px}
+.repo{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;font-weight:700;color:var(--green)}
+
+/* 첫 화면 */
+.hero{position:relative;color:#fff;background:#1c8f4a;overflow:hidden;isolation:isolate}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 24px;padding:14px max(5vw,16px,calc((100vw - 1160px)/2));font-weight:600}
+.hero nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:#0d3a20}
+.hero nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center;padding:20px max(5vw,16px,calc((100vw - 1160px)/2)) 0;min-height:560px}
+.who{color:#0b3019;align-self:start;padding-top:clamp(12px,4vw,56px)}
+.who p{font-size:clamp(19px,2.3vw,25px);line-height:1.45;font-weight:600;margin-top:18px}
+.who .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;font-weight:700;text-decoration:none;background:#0d4a28;color:#fff}
+.go a+a{background:#fff;color:#0d4a28}
+.gear{position:relative;align-self:end;height:540px}
+.phone{position:absolute;right:0;top:20px;width:270px;padding:9px;border-radius:42px;background:#101713;box-shadow:inset 0 0 0 2px #3d4841,18px 18px 0 rgba(6,50,25,.32)}
+.phone img{border-radius:33px;width:100%}
+.watch{position:absolute;left:0;bottom:52px;width:206px}
+.strap{height:54px;margin:0 34px;background:#e8590c;border-radius:14px 14px 0 0}
+.strap+.case+.strap{border-radius:0 0 14px 14px}
+.case{position:relative;background:#121814;border-radius:50px;padding:14px;box-shadow:inset 0 0 0 3px #48534b,14px 14px 0 rgba(6,50,25,.32)}
+.case::after{content:"";position:absolute;right:-7px;top:62px;width:8px;height:38px;border-radius:0 5px 5px 0;background:#48534b}
+.face{background:#000;border-radius:37px;padding:16px 14px 14px;color:#f4f7f5;text-align:center}
+.face .r{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:700;padding:0 6px}
+.face .r span+span{color:#4fd487}
+.face output{display:block;font-size:74px;line-height:1.05;font-weight:800;font-variant-numeric:tabular-nums}
+.face .t{font-size:15px;font-weight:700;height:24px;line-height:24px}
+.face button{width:52px;height:52px;border:0;border-radius:50%;font-size:28px;line-height:1;font-weight:700;background:#24382b;color:#fff}
+.face button:last-child{background:#2bb866;color:#04210f}
+.face .r.b{margin-top:6px;padding:0 4px}
+
+/* 본문 */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,48px);margin-top:clamp(32px,4vw,52px)}
+.cols p{color:var(--sub);margin-top:8px;font-size:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:0}
+.nums div{border-top:3px solid var(--green);padding-top:12px}
+.nums dd{font-size:clamp(36px,5vw,60px);line-height:1;font-weight:800;letter-spacing:-.03em;color:var(--flag)}
+.nums dt{margin-top:10px;font-size:15px;line-height:1.45}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+
+.cmp{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:#24382b}
+.cmp canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:auto}
+.cmp #cb{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp i{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.cmp i::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23157a3e' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 14l-8 8 8 8M27 14l8 8-8 8'/%3E%3C/svg%3E")}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cmp:focus-within{outline:3px solid var(--flag);outline-offset:3px}
+.cmp b{position:absolute;bottom:14px;padding:4px 12px;border-radius:16px;background:rgba(9,28,16,.82);color:#fff;font-size:14px;pointer-events:none}
+.cmp b.l{left:14px}.cmp b.rr{right:14px}
+.seg{display:flex;gap:6px;margin-top:14px}
+.seg button{flex:1;min-height:46px;padding:4px 6px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-weight:700;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.bars{margin-top:28px;display:grid;gap:22px}
+.bars h3 small{font-weight:500;color:var(--sub);font-size:14.5px;margin-left:6px}
+.bar{display:grid;grid-template-columns:52px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:15px;margin-top:6px;font-variant-numeric:tabular-nums}
+.bar span{height:16px;border-radius:0 8px 8px 0;background:light-dark(#b4c3b8,#4a6153)}
+.bar.me{font-weight:700}.bar.me span{background:var(--flag)}
+.bar em{font-style:normal;text-align:right}
+
+.street{position:relative;background:#1b1d22;color:#fff}
+.street img{width:100%;height:clamp(300px,56vw,720px);object-fit:cover}
+.street .seg{position:absolute;left:max(5vw,16px,calc((100vw - 1160px)/2));bottom:24px;margin:0;width:min(340px,calc(100vw - 32px))}
+.street .seg button{border-color:transparent;background:#fff;color:#1b1d22;font-size:18px;min-height:52px}
+.street .seg button[aria-pressed=true]{background:#ff8a4c;color:#1b1d22}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,80px)}
+.shot{height:400px;border-radius:18px;overflow:hidden;margin-bottom:26px;display:flex;justify-content:center;align-items:flex-start;padding:28px 24px 0}
+.shot.a{background:#1b2d48}.shot.b{background:#c98f5a}
+.shot img{border-radius:18px 18px 0 0}
+.shot.a img{width:290px;height:auto;align-self:flex-end}
+.shot.b img{width:100%;height:100%;object-fit:cover;object-position:left top}
+.two h2{font-size:clamp(26px,3.2vw,34px)}
+ul{padding-left:1.15em;margin-top:16px}li{margin:7px 0}li::marker{color:var(--flag)}
+
+.cv{display:grid;grid-template-columns:170px minmax(0,1fr);gap:0 32px;margin-top:36px}
+.cv dt,.cv dd{border-top:1px solid var(--line);padding:20px 0}
+.cv dt{color:var(--sub);font-size:15.5px}
+.cv dd p{color:var(--sub);margin-top:4px;max-width:44em}
+.end{background:var(--deep);color:#fff}
+.end a{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;font-size:clamp(20px,3vw,28px);font-weight:700;overflow-wrap:anywhere}
+.end p{opacity:.85;margin-top:14px}
+@media(min-width:681px) and (max-width:960px){.watch{left:-64px}}
+@media(max-width:860px){
+ .split,.two{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:680px){
+ .hero nav{gap:0 16px}
+ .top{grid-template-columns:minmax(0,1fr);gap:20px;min-height:0}.gear{height:470px;width:100%;max-width:400px;justify-self:center}
+ .phone{width:226px;top:24px}.watch{width:184px;bottom:20px}.face{padding:12px 10px}.face output{font-size:62px}
+ .cv{grid-template-columns:minmax(0,1fr)}.cv dt{padding-bottom:0}.cv dd{border:0;padding-top:4px}.nums{gap:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ea"/><stop offset="1" stop-color="#e4f5e6"/></linearGradient>
+  <linearGradient id="fw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4cc06a"/><stop offset="1" stop-color="#1c8f4a"/></linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h1440v760H0z"/>
+ <path fill="#b9dfcf" d="M0 430C180 350 330 400 500 360S850 300 1010 350s290 20 430-30v440H0z"/>
+ <path fill="#7fc79a" d="M0 490c160-60 300-20 470-50s330-70 520-30 300 40 450-10v360H0z"/>
+ <g fill="#2f8a52"><path d="M0 470q30-60 62-20 20-60 64-16 34-40 60 20 30-20 44 30L0 540z"/><path d="M1190 440q24-64 62-24 26-56 70-10 40-36 62 14 30-20 56 10v100h-250z"/></g>
+ <path fill="url(#fw)" d="M0 540c220-70 420-60 640-66s520-40 800 20v266H0z"/>
+ <path fill="#79d67f" d="M150 760c60-120 190-190 340-214s280-22 330-58c60 40 10 90-90 130s-190 80-220 142z"/>
+ <path fill="#9be58f" d="M640 497c30-22 210-26 236 0s-40 34-118 34-140-14-118-34z"/>
+ <path fill="#f3e3b3" d="M476 556c40-22 96-14 104 4s-34 28-74 26-56-16-30-30z"/><path fill="#d9c28a" d="M476 556c40-22 96-14 104 4-30-10-70-10-104-4z"/>
+ <path fill="#14703a" opacity=".45" d="M757 508l110 12-108-6z"/>
+ <path stroke="#fff" stroke-width="5" d="M757 510V356"/><path fill="#e8590c" d="M759 356l62 22-62 24z"/><path fill="#b8430a" d="M759 380l56 0-56 22z"/>
+ <ellipse cx="757" cy="511" rx="11" ry="4" fill="#0d4a28"/><circle cx="700" cy="514" r="6" fill="#fff"/>
+</svg>
+<nav aria-label="바로 가기"><a href="#virdie">Virdie</a><a href="#capstone">캡스톤</a><a href="#more">다른 프로젝트</a><a href="#resume">이력</a><a href="#contact">연락</a></nav>
+<div class="top">
+ <div class="who">
+  <h1>이시훈</h1>
+  <p>기획부터 개발, 배포, 운영 규칙까지<br>직접 만드는 AI·앱 개발자입니다.</p>
+  <div class="go"><a href="#resume">이력 보기</a><a href="https://github.com/sihunlee23">GitHub</a></div>
+ </div>
+ <div class="gear">
+  <div class="phone"><img src="img/virdie-scorecard.jpg" width="585" height="1200" alt="Virdie 웹 스코어카드. 네 명의 순위와 홀별 타수가 보인다"></div>
+  <div class="watch"><div class="strap"></div><div class="case"><div class="face" role="group" aria-label="워치 타수 입력 체험">
+   <div class="r"><span>7H 파4</span><span>132m</span></div>
+   <output id="st" aria-live="polite">3</output><div class="t" id="term">버디</div>
+   <div class="r b"><button id="minus" aria-label="한 타 빼기">−</button><button id="plus" aria-label="한 타 더하기">+</button></div>
+  </div></div><div class="strap"></div></div>
+ </div>
+</div>
+</header>
+<main>
+<section class="band" id="virdie">
+ <div class="split">
+  <div>
+   <h2>Virdie</h2>
+   <p class="lead">캐디 없는 라운드에서 휴대폰을 꺼내지 않고 타수를 기록하는 아이폰·애플워치 골프 앱입니다.</p>
+   <p class="meta">1인 개발(기획, 디자인, 개발, 배포, 테스터 운영) · TestFlight 내부 배포<br>Swift, SwiftUI, CoreMotion, Firebase, React, GitHub Actions</p>
+   <a class="repo" href="https://github.com/sihunlee23/virdie-golf">코드 보기: sihunlee23/virdie-golf</a>
+  </div>
+  <dl class="nums">
+   <div><dt>공유 게임 권한을 검증하는 보안 규칙 테스트</dt><dd>41</dd></div>
+   <div><dt>점수 계산과 동기화를 지키는 단위 테스트</dt><dd>27</dd></div>
+   <div><dt>타수를 입력하는 화면: 폰, 워치, 위젯, Live Activity</dt><dd>4</dd></div>
+  </dl>
+ </div>
+ <div class="cols">
+  <div><h3>손목에서 끝나는 기록</h3><p>워치, 위젯, Live Activity에서 바로 타수를 넣습니다. 워치는 손목 움직임으로 스윙을 감지해 타수 추가를 제안하고, 걷기 리듬은 걸러 냅니다.</p></div>
+  <div><h3>권한은 서버 규칙으로</h3><p>초대 코드로 모인 동반자는 자기 타수만, 리더는 전체를 고칠 수 있습니다. 이 규칙을 앱 화면이 아니라 Firestore 보안 규칙으로 강제했습니다.</p></div>
+  <div><h3>동의한 데이터만, 좌표 없이</h3><p>스윙 데이터는 동의한 사용자에게서만 좌표를 지우고 받습니다. App Check로 앱이 아닌 곳의 접근을 막고, 공개 코드에서는 키와 식별자를 제거했습니다.</p></div>
+ </div>
+ <p class="cap">첫 화면의 휴대폰은 가상 데이터로 실행한 실제 웹 스코어카드이고, 워치는 앱의 입력 화면을 간단히 재현한 것입니다. + 와 − 를 눌러 볼 수 있습니다.</p>
+</section>
+
+<section class="band soft" id="capstone">
+ <h2>웨이블릿 기반 다중 스케일 확산 모델</h2>
+ <p class="lead">확산 모델이 머리카락, 속눈썹, 직물 같은 세밀한 질감을 뭉개는 문제를, 주파수 대역별로 나눠 복원해 개선한 캡스톤 연구입니다.</p>
+ <p class="meta">4인 팀, 논문 제1저자 · 한밭대학교 졸업작품 2025. 12. · Python, TensorFlow, PyWavelets, RTX 4090</p>
+ <div class="split" style="margin-top:40px;align-items:start">
+  <figure>
+   <div class="cmp" id="cmp"><canvas id="ca" width="128" height="128"></canvas><canvas id="cb" width="128" height="128"></canvas><i></i><b class="l">저주파만</b><b class="rr" id="lab">모든 대역</b><input type="range" id="pos" min="0" max="100" value="50" aria-label="두 이미지 비교 위치"></div>
+   <div class="seg" id="stage" role="group" aria-label="복원 단계"></div>
+   <figcaption>복원 순서를 보여 주려고 직접 그린 그림(128×128)에 웨이블릿 변환을 적용한 화면입니다. <strong>모델의 출력이 아닙니다.</strong> 실제 실험 결과에는 실존 인물의 얼굴이 있어 싣지 않았습니다.</figcaption>
+  </figure>
+  <div>
+   <h3>SR3보다 세 지표 모두 좋아졌습니다</h3>
+   <p style="color:var(--sub);margin-top:6px">인물 얼굴 1,000장, 128×128 기준</p>
+   <div class="bars" id="bars"></div>
+   <h3 style="margin-top:32px">지표를 일부러 더했습니다</h3>
+   <p style="margin-top:8px">픽셀 차이를 재는 PSNR과 SSIM만으로는 질감이 자연스러운지 알기 어렵습니다. 그래서 사람의 시각 평가에 더 가까운 NIQE와 SIFID를 함께 비교했습니다.</p>
+   <h3 style="margin-top:24px">구조를 지키며 디테일을 쌓습니다</h3>
+   <p style="margin-top:8px">대역마다 독립된 확산 모델을 두고, 앞 단계 결과를 다음 단계에 섞어 큰 구조가 흔들리지 않게 했습니다. 섞는 방식은 기존 다중 스케일 확산 연구를 참고했습니다.</p>
+   <a class="repo" href="https://github.com/sihunlee23/wavelet-cascade-diffusion-sr3">소규모 설정의 구현 코드 보기</a>
+  </div>
+ </div>
+</section>
+
+<section id="more">
+ <div class="street"><img id="simg" src="img/street-2013.jpg" width="1120" height="630" alt="2013년으로 설정한 3D 번화가">
+  <div class="seg" id="years" role="group" aria-label="연도 선택"></div></div>
+ <div class="band">
+  <h2>그때 그 거리</h2>
+  <p class="lead">연도를 고르면 한 번화가의 간판, 옷차림, 가게가 그 해로 바뀌는 3D 웹 게임입니다.</p>
+  <p class="meta">팀 프로젝트, 기획·개발 주도(커밋 11개 중 10개 작성) · JavaScript, Three.js, Vite, GitHub Actions</p>
+  <div class="cols">
+   <div><h3>함께 고쳐도 부딪히지 않게</h3><p>연도마다 폴더와 브랜치를 나누고 커밋·PR 규칙을 문서로 만들어, 여러 명이 동시에 작업할 수 있는 구조로 바꿨습니다.</p></div>
+   <div><h3>합치기 전에 자동 검증</h3><p>연도 데이터 검사와 빌드를 PR마다 실행하고, 합쳐지면 GitHub Pages로 자동 배포합니다.</p></div>
+   <div><h3>저작권 문제를 먼저 차단</h3><p>배경음악은 직접 합성하고, 가게 이름은 모두 가상으로 지었습니다. 실존 인물 사진은 쓰지 않았습니다.</p></div>
+  </div>
+  <a class="repo" href="https://github.com/wheneveryonewasyoung/nyearsago">코드 보기: wheneveryonewasyoung/nyearsago</a>
+ </div>
+ <div class="band soft"><div class="two">
+  <article>
+   <div class="shot a"><img src="img/ttaradeul-approval.jpg" width="624" height="816" alt="따라들 대화 화면. 병원 예약 전에 어르신의 승인을 받는 카드가 보인다"></div>
+   <h2>따라들</h2>
+   <p class="lead">자녀에게 연락하기 눈치 보이는 부모님을 위한 AI 에이전트 앱 MVP입니다.</p>
+   <p class="meta">1인 기획·개발 · React Native(Expo), TypeScript<br>현재 답변은 시연용 가짜 에이전트가 합니다.</p>
+   <ul><li>권한 단계는 모델이 아니라 앱 정책이 정하고, 모르는 작업은 가장 높은 단계로 다룹니다.</li><li>예약, 주문, 결제는 어르신이 직접 눌러야 실행되고, 승인 요청은 10분 뒤 만료됩니다.</li><li>송금은 대신 하지 않고 가족 확인을 안내합니다.</li></ul>
+   <a class="repo" href="https://github.com/sihunlee23/daughterson-p">코드 보기: sihunlee23/daughterson-p</a>
+  </article>
+  <article>
+   <div class="shot b"><img src="img/lunch-wall.jpg" width="1170" height="832" alt="코르크 벽에 포스트잇처럼 붙은 희망 메뉴 목록"></div>
+   <h2>희망 급식 메뉴 조사</h2>
+   <p class="lead">먹고 싶은 메뉴를 추천·투표하고 건의사항을 남기는 게시판 웹앱입니다.</p>
+   <p class="meta">1인 개발 개인 프로젝트 · Flask, Supabase Postgres, Vercel<br>화면의 이름과 부서는 모두 예시입니다.</p>
+   <ul><li>권한, 중복 투표, 입력 검증을 모두 서버에서 처리하고 쓰기 요청에는 CSRF 토큰을 요구합니다.</li><li>모든 테이블에 RLS를 켜 외부 API로는 데이터를 읽을 수 없습니다.</li><li>인증, 메뉴, 건의, 관리자 기능을 pytest 41개로 확인합니다.</li></ul>
+   <a class="repo" href="https://github.com/sihunlee23/lunch-survey">코드 보기: sihunlee23/lunch-survey</a>
+  </article>
+ </div></div>
+</section>
+
+<section class="band" id="resume">
+ <h2>이력</h2>
+ <dl class="cv">
+  <dt>2026. 11. ~ 재직 중</dt><dd><h3>공공기관 AI 체험형 인턴</h3><p>현업의 AI 활용 수요를 조사해 우선순위를 정하고, 과제를 프로토타입으로 검증합니다. 보안과 개인정보 보호를 먼저 따져야 하는 환경이라 기관명과 세부 과제는 공개하지 않습니다.</p></dd>
+  <dt>2019. 3. ~ 2026. 2.</dt><dd><h3>한밭대학교 정보통신공학과 졸업</h3></dd>
+  <dt>2024. 6. ~ 2024. 8.</dt><dd><h3>영국 울버햄튼 대학교 단기 연수</h3></dd>
+  <dt>영어</dt><dd><h3>TOEIC 875점</h3><p>2024. 4. 취득 · 비즈니스 회화 가능</p></dd>
+  <dt>AI·데이터</dt><dd>Python, TensorFlow, PyTorch, Keras, OpenCV, FFmpeg</dd>
+  <dt>앱·웹</dt><dd>Swift, Xcode, React, JavaScript, CSS, Flask, FastAPI</dd>
+  <dt>배포·협업</dt><dd>Firebase, Docker, Kubernetes, GitHub</dd>
+ </dl>
+</section>
+</main>
+<footer class="band end" id="contact"><h2>연락</h2><a href="mailto:lsh6728@naver.com">lsh6728@naver.com</a><br><a href="https://github.com/sihunlee23">github.com/sihunlee23</a><p>자세한 이력서는 지원서와 함께 PDF로 보내 드립니다.</p></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+// 워치 타수 입력
+let n=3;const terms={'-3':'알바트로스','-2':'이글','-1':'버디',0:'파',1:'보기',2:'더블 보기',3:'트리플 보기'};
+const score=()=>{$('st').textContent=n;const d=n-4;$('term').textContent=terms[d]||'+'+d;$('term').style.color=d<0?'#ff8a4c':d?'#f4f7f5':'#4fd487';$('minus').disabled=n<2};
+$('plus').onclick=()=>{n=Math.min(12,n+1);score()};$('minus').onclick=()=>{n=Math.max(1,n-1);score()};score();
+
+// 연도 바꾸기
+const pick=(box,items,on,fn)=>{$(box).innerHTML=items.map((t,i)=>`<button type="button" id="${box}-${i}" aria-pressed="${i===on}">${t}</button>`).join('');
+ [...$(box).children].forEach((b,i,all)=>b.onclick=()=>{all.forEach(x=>x.setAttribute('aria-pressed',x===b));fn(i)})};
+const ys=[2013,2020,2026];ys.forEach(y=>{new Image().src=`img/street-${y}.jpg`});
+pick('years',ys,0,i=>{$('simg').src=`img/street-${ys[i]}.jpg`;$('simg').alt=`${ys[i]}년으로 설정한 3D 번화가`});
+
+// 논문 표 1 수치. 막대 길이는 지표마다 두 값 중 큰 쪽이 100%
+const M=[['SSIM','높을수록 좋음',.9529,.9584,4],['NIQE','낮을수록 좋음',1.4676,1.3552,4],['SIFID','낮을수록 좋음',37.781,23.695,3]];
+$('bars').innerHTML=M.map(([k,h,a,b,d])=>`<div><h3>${k}<small>${h}</small></h3>${[['SR3',a,''],['제안',b,' me']].map(([t,v,c])=>`<div class="bar${c}">${t}<span style="width:${v/Math.max(a,b)*100}%"></span><em>${v.toFixed(d)}</em></div>`).join('')}</div>`).join('');
+
+// 원본 그림: 털모자를 쓴 가상 인물
+const N=128,src=document.createElement('canvas');src.width=src.height=N;const c=src.getContext('2d',{willReadFrequently:true});
+const fill=(col,f)=>{c.fillStyle=col;c.beginPath();f();c.fill()},line=(col,w,f)=>{c.strokeStyle=col;c.lineWidth=w;c.beginPath();f();c.stroke()};
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+const g=c.createLinearGradient(0,0,N,N);g.addColorStop(0,'#8fd3ea');g.addColorStop(1,'#2f8a52');c.fillStyle=g;c.fillRect(0,0,N,N);
+fill('#5a3220',()=>c.ellipse(64,76,41,48,0,0,7));
+for(let i=0;i<150;i++){const l=i%2?1:-1,x=64+l*(27+rnd()*15);line(['#2f170e','#8a5433','#b87a4b'][i%3],.7,()=>{c.moveTo(x,50+rnd()*10);c.quadraticCurveTo(x+l*(3+rnd()*5),84,x+l*(rnd()*6-2),118+rnd()*10)})}
+fill('#e8590c',()=>c.ellipse(64,136,50,24,0,0,7));
+fill('#d99a72',()=>c.rect(54,96,20,20));fill('#f2bd94',()=>c.ellipse(64,75,27,33,0,0,7));
+c.save();c.beginPath();c.ellipse(64,75,27,33,0,0,7);c.clip();fill('rgba(190,110,70,.35)',()=>c.ellipse(90,82,16,36,0,0,7));c.restore();
+for(const x of[53,75]){fill('#fff',()=>c.ellipse(x,76,6,3.6,0,0,7));fill('#3b2416',()=>c.arc(x,76,3,0,7));fill('#fff',()=>c.arc(x+1,75,.9,0,7));
+ for(let k=-3;k<4;k++)line('#22120a',.7,()=>{c.moveTo(x+k*1.8,73+Math.abs(k)*.4);c.lineTo(x+k*2.4,69.5+Math.abs(k)*.5)});
+ line('#4a2818',1.6,()=>{c.moveTo(x-6,66);c.quadraticCurveTo(x,62.5,x+6,66)})}
+line('#c07a52',1.2,()=>{c.moveTo(64,78);c.quadraticCurveTo(61,88,66,88)});
+line('#a63d2c',2,()=>{c.moveTo(56,95);c.quadraticCurveTo(64,101,73,95)});
+c.save();c.beginPath();c.moveTo(28,58);c.bezierCurveTo(24,6,104,6,100,58);c.closePath();c.clip();c.fillStyle='#157a3e';c.fillRect(0,0,N,N);
+for(let y=8;y<60;y+=4)for(let x=24;x<106;x+=5){line('#a9efbd',.9,()=>{c.moveTo(x,y);c.lineTo(x+2.5,y+3);c.lineTo(x+5,y)});line('#0a4522',.8,()=>{c.moveTo(x,y+1.6);c.lineTo(x+2.5,y+4.6);c.lineTo(x+5,y+1.6)})}
+c.restore();
+c.fillStyle='#f4f7f5';c.beginPath();c.roundRect(25,50,78,12,5);c.fill();for(let x=28;x<102;x+=3)line('#8aa394',.9,()=>{c.moveTo(x,51);c.lineTo(x,61)});
+fill('#f4f7f5',()=>c.arc(64,15,8,0,7));for(let i=0;i<34;i++){const a=rnd()*6.3;line(i%2?'#9fb0a5':'#fff',.7,()=>{c.moveTo(64+Math.cos(a)*3,15+Math.sin(a)*3);c.lineTo(64+Math.cos(a)*11,15+Math.sin(a)*11)})}
+
+// db2 2차원 웨이블릿 변환 (경계는 순환)
+const L=[.4829629131,.8365163037,.2241438680,-.1294095226],H=[-.1294095226,-.2241438680,.8365163037,-.4829629131],h=N/2;
+const px=c.getImageData(0,0,N,N).data;
+const pass=(a,row,inv)=>{const o=new Float32Array(N*N),at=(l,i)=>row?l*N+i:i*N+l;
+ for(let l=0;l<N;l++)for(let i=0;i<h;i++)for(let k=0;k<4;k++){const j=(2*i+k)%N;
+  if(inv)o[at(l,j)]+=L[k]*a[at(l,i)]+H[k]*a[at(l,h+i)];else{o[at(l,i)]+=L[k]*a[at(l,j)];o[at(l,h+i)]+=H[k]*a[at(l,j)]}}return o};
+const W=[0,1,2].map(ch=>{const a=new Float32Array(N*N);for(let i=0;i<N*N;i++)a[i]=px[i*4+ch];return pass(pass(a,true),false)});
+// 단계별 유지 대역: 저주파, +가로(LH), +세로(HL), +대각(HH)
+const draw=(id,st)=>{const im=new ImageData(N,N);W.forEach((w,ch)=>{const a=w.map((v,i)=>{const hx=i%N>=h,hy=i>=N*h;return(hx&&hy?st>2:hx?st>1:hy?st>0:true)?v:0});
+ pass(pass(a,false,true),true,true).forEach((v,i)=>im.data[i*4+ch]=v)});for(let i=3;i<N*N*4;i+=4)im.data[i]=255;$(id).getContext('2d').putImageData(im,0,0)};
+draw('ca',0);draw('cb',3);
+const names=['저주파','+ 가로','+ 세로','+ 대각'],labs=['저주파만','가로까지','세로까지','모든 대역'];
+pick('stage',names,3,i=>{draw('cb',i);$('lab').textContent=labs[i]});
+$('pos').oninput=e=>$('cmp').style.setProperty('--x',e.target.value+'%');
+}
+</script>
+</body>
+</html>
